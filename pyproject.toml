@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x509-pqc-pin"
+version = "1.0.0"
+description = "Zero-dependency pure-Python ASN.1 DER X.509 parser, OpenSSL-matching SPKI pin-sha256 generator, CA/B Forum SC-081 lifetime auditor, and NIST FIPS 204/205 PQC OID detector."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Kshitij Gupta"}
+]
+keywords = ["x509", "tls", "asn1", "der", "pem", "spki", "pin-sha256", "pqc", "ml-dsa", "slh-dsa", "security"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security :: Cryptography",
+]
+dependencies = []
+
+[project.scripts]
+x509-pqc-pin = "x509_pqc_pin:main"
+
+[project.urls]
+Homepage = "https://theinfosiast.com/x509-pem-certificate-inspector/"
+Documentation = "https://theinfosiast.com/x509-pem-certificate-inspector/"
+"PQC TLS Dataset" = "https://theinfosiast.com/api/v1/pqc-tls-wire-sizes.json"
+
+[tool.setuptools]
+py-modules = ["x509_pqc_pin"]
